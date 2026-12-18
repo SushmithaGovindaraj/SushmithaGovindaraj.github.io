@@ -437,48 +437,6 @@ a:hover {
   color: var(--muted);
 }
 
-/* at a glance */
-.glance {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin: clamp(48px, 7vw, 80px) 0 0;
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-}
-
-.glance > div {
-  padding: 22px 24px;
-}
-
-.glance > div + div {
-  border-left: 1px solid var(--rule);
-}
-
-.glance dt {
-  font-family: var(--mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 8px;
-}
-
-.glance dd {
-  margin: 0;
-  font-size: 0.95rem;
-  line-height: 1.5;
-}
-
-.glance__n {
-  display: block;
-  font-family: var(--serif);
-  font-size: 2rem;
-  line-height: 1.1;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-
 /* ---------- sections ---------- */
 .section {
   padding: clamp(64px, 9vw, 112px) 0;
@@ -839,6 +797,26 @@ a:hover {
   font-size: 1.45rem;
 }
 
+.card__img {
+  margin: -28px -28px 22px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-bottom: 1px solid var(--rule);
+  border-radius: var(--radius) var(--radius) 0 0;
+  background: var(--paper-2);
+}
+
+.card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+
+.card:hover .card__img img {
+  transform: scale(1.03);
+}
+
 .card > p:not(.case__kicker):not(.card__links) {
   flex: 1;
 }
@@ -847,19 +825,14 @@ a:hover {
 .skills {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0;
-  border-top: 1px solid var(--rule-strong);
+  gap: 20px;
 }
 
 .skill {
-  padding: 24px 24px 24px 0;
-  border-bottom: 1px solid var(--rule);
-}
-
-.skill:nth-child(3n + 2),
-.skill:nth-child(3n + 3) {
-  padding-left: 24px;
-  border-left: 1px solid var(--rule);
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
 }
 
 .skill h3 {
@@ -869,14 +842,76 @@ a:hover {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--teal);
-  margin-bottom: 10px;
+  margin-bottom: 14px;
 }
 
-.skill p {
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   margin: 0;
-  font-size: 0.975rem;
-  line-height: 1.75;
+  padding: 0;
+  list-style: none;
+}
+
+.chips li {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  font-size: 0.9rem;
+  line-height: 1.35;
   color: var(--ink);
+}
+
+.chips li.is-key {
+  background: var(--teal-wash);
+  border-color: rgba(11, 110, 105, 0.35);
+  color: var(--teal);
+  font-weight: 500;
+}
+
+/* ---------- education ---------- */
+.edu {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.edu__item {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 20px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+.edu__item img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 4px;
+  background: var(--surface);
+}
+
+.edu__item h3 {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.edu__school {
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.edu__item .tags {
+  margin-bottom: 0;
 }
 
 /* ---------- credentials ---------- */
@@ -1167,17 +1202,6 @@ a:hover {
   .skills {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .skill:nth-child(3n + 2),
-  .skill:nth-child(3n + 3) {
-    padding-left: 0;
-    border-left: 0;
-  }
-
-  .skill:nth-child(2n) {
-    padding-left: 24px;
-    border-left: 1px solid var(--rule);
-  }
 }
 
 @media (max-width: 640px) {
@@ -1209,15 +1233,6 @@ a:hover {
     gap: 0;
   }
 
-  .glance {
-    grid-template-columns: 1fr;
-  }
-
-  .glance > div + div {
-    border-left: 0;
-    border-top: 1px solid var(--rule);
-  }
-
   .job {
     grid-template-columns: 1fr;
     gap: 6px;
@@ -1228,13 +1243,14 @@ a:hover {
   }
 
   .cards,
-  .skills {
+  .skills,
+  .edu {
     grid-template-columns: 1fr;
   }
 
-  .skill:nth-child(2n) {
-    padding-left: 0;
-    border-left: 0;
+  .edu__item {
+    grid-template-columns: 1fr;
+    gap: 14px;
   }
 
   .section__note {
