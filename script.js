@@ -1,9 +1,50 @@
-// Portfolio interactions: scroll reveal, meter bars, header state, active nav link.
+// Portfolio interactions: language switch, scroll reveal, header state, active nav link.
 (function () {
   'use strict';
 
   const root = document.documentElement;
   root.classList.add('js');
+
+  // EN / DE switch. English lives in the HTML; German comes from i18n-de.js.
+  const LANG_KEY = 'lang';
+  const german = window.I18N_DE || {};
+  const translatable = Array.from(document.querySelectorAll('[data-i18n]'));
+  const english = new Map(translatable.map((el) => [el, el.innerHTML]));
+  const langButtons = Array.from(document.querySelectorAll('[data-lang]'));
+
+  const readSavedLang = () => {
+    const fromUrl = new URLSearchParams(window.location.search).get('lang');
+    if (fromUrl === 'de' || fromUrl === 'en') return fromUrl;
+    try {
+      return window.localStorage.getItem(LANG_KEY) === 'de' ? 'de' : 'en';
+    } catch (err) {
+      return 'en'; // storage blocked (private mode): fall back to English
+    }
+  };
+
+  const applyLang = (lang) => {
+    translatable.forEach((el) => {
+      const de = german[el.dataset.i18n];
+      el.innerHTML = lang === 'de' && de ? de : english.get(el);
+    });
+    root.lang = lang;
+    langButtons.forEach((btn) => btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang)));
+  };
+
+  langButtons.forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const lang = btn.dataset.lang;
+      applyLang(lang);
+      try {
+        window.localStorage.setItem(LANG_KEY, lang);
+      } catch (err) {
+        // storage blocked: the switch still works for this visit
+      }
+    })
+  );
+
+  const initialLang = readSavedLang();
+  if (initialLang !== 'en') applyLang(initialLang);
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const revealables = document.querySelectorAll('.reveal');

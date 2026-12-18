@@ -15,13 +15,15 @@ The site covers experience, projects with measured results, publications and cer
 
 ## Tech
 
-Static site: HTML, CSS and a small vanilla JavaScript file (scroll reveal, active navigation).
+Static site: HTML, CSS and a small vanilla JavaScript file (EN / DE switch, scroll reveal, active navigation).
 No frameworks or build step; fonts from Google Fonts (Newsreader, IBM Plex). Hosted on GitHub Pages.
+The page opens in English; `?lang=de` opens it in German.
 
 ```
-index.html   page content
+index.html   page content (English)
+i18n-de.js   German text for the language switch
 styles.css   styles
-script.js    animations, typing effect, scroll reveal
+script.js    language switch, scroll reveal, header and navigation state
 assets/      images, CV, reports and certificates
 ```
 

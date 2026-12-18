@@ -35,7 +35,7 @@
             <pattern id="dgrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#16213A" stroke-opacity="0.07"/></pattern>
         </defs>
     </svg>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
     <!-- Header -->
     <header class="site-header" data-header>
@@ -45,15 +45,19 @@
                 <span class="brand__name">Sushmitha Govindaraj</span>
             </a>
             <nav class="site-nav" aria-label="Main navigation">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#education">Education</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
+                <a href="#about" data-i18n="nav.about">About</a>
+                <a href="#skills" data-i18n="nav.skills">Skills</a>
+                <a href="#education" data-i18n="nav.education">Education</a>
+                <a href="#experience" data-i18n="nav.experience">Experience</a>
+                <a href="#projects" data-i18n="nav.projects">Projects</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
             </nav>
+            <div class="lang" role="group" aria-label="Language / Sprache">
+                <button type="button" class="lang__btn" data-lang="en" aria-pressed="true">EN</button>
+                <button type="button" class="lang__btn" data-lang="de" aria-pressed="false">DE</button>
+            </div>
             <a href="assets/Sushmitha_Govindaraj_CV_general.pdf" class="btn btn--small btn--ink" target="_blank"
-                rel="noopener">CV&nbsp;(PDF)</a>
+                rel="noopener" data-i18n="cv.small">CV&nbsp;(PDF)</a>
         </div>
     </header>
 
@@ -66,28 +70,28 @@
                         Sushmitha Govindaraj
                         <span class="hero__role">AI &amp; Data Engineer</span>
                     </h1>
-                    <p class="hero__lede load" style="--i:2">
+                    <p class="hero__lede load" style="--i:2" data-i18n="hero.lede">
                         I build retrieval-augmented LLM applications and the data pipelines behind them, and I
                         measure whether they work. Currently on Databricks and PySpark at Wilo SE, with a
                         background in robotics and sensor fusion.
                     </p>
                     <ul class="facts load" style="--i:3" aria-label="Key facts">
-                        <li><span class="facts__k">Looking for</span>Full-time AI Engineer / Data Scientist role
+                        <li data-i18n="facts.look"><span class="facts__k">Looking for</span>Full-time AI Engineer / Data Scientist role
                         </li>
-                        <li><span class="facts__k">Location</span>Dortmund &rarr; Rhein-Main (Feb 2027)</li>
-                        <li><span class="facts__k">Degree</span>M.Sc. Automation &amp; Robotics, TU Dortmund</li>
-                        <li><span class="facts__k">Languages</span>English C2 &middot; German B1 (telc), B2 in progress
+                        <li data-i18n="facts.loc"><span class="facts__k">Location</span>Dortmund &rarr; Rhein-Main (Feb 2027)</li>
+                        <li data-i18n="facts.degree"><span class="facts__k">Degree</span>M.Sc. Automation &amp; Robotics, TU Dortmund</li>
+                        <li data-i18n="facts.lang"><span class="facts__k">Languages</span>English C2 &middot; German B1 (telc), B2 in progress
                         </li>
                     </ul>
                     <div class="hero__actions load" style="--i:4">
                         <a href="assets/Sushmitha_Govindaraj_CV_general.pdf" class="btn btn--ink" target="_blank"
-                            rel="noopener">View CV</a>
-                        <a href="mailto:sushmitharaj2000@gmail.com" class="btn btn--line">Email me</a>
+                            rel="noopener" data-i18n="btn.cv">View CV</a>
+                        <a href="mailto:sushmitharaj2000@gmail.com" class="btn btn--line" data-i18n="btn.mail">Email me</a>
                     </div>
                 </div>
                 <figure class="hero__portrait load" style="--i:2">
                     <img src="assets/headshot.jpg" alt="Portrait of Sushmitha Govindaraj" width="320" height="320">
-                    <figcaption class="now-card">
+                    <figcaption class="now-card" data-i18n="now">
                         <span class="now-card__k">Now</span>
                         Working student, Programming &amp; Data Analysis
                         <span class="now-card__org">Wilo SE &middot; Global R&amp;D</span>
@@ -101,16 +105,16 @@
         <section class="section" id="about" aria-labelledby="about-title">
             <div class="wrap">
                 <header class="section__head reveal">
-                    <h2 id="about-title">About</h2>
+                    <h2 id="about-title" data-i18n="h.about">About</h2>
                 </header>
                 <div class="about reveal">
                     <div class="about__body">
-                        <p class="about__lead">
+                        <p class="about__lead" data-i18n="about.p1">
                             I am completing my M.Sc. in Automation &amp; Robotics at TU Dortmund and build GenAI and
                             machine learning systems end to end: retrieval-augmented generation, agentic workflows with
                             LangChain and LangGraph, and the data pipelines that feed them.
                         </p>
-                        <p>
+                        <p data-i18n="about.p2">
                             At Wilo SE I am a working student in programming and data analysis, working on industrial
                             IoT pump data: debugging and tuning Databricks Structured Streaming pipelines, designing
                             automated error-messaging logic for operational data, and running performance analysis on
@@ -118,16 +122,16 @@
                             project ships with tests, a golden question set and published retrieval scores, including
                             where it falls short.
                         </p>
-                        <p>
+                        <p data-i18n="about.p3">
                             My engineering foundation is in robotics and autonomous systems, from sonar-based SLAM and
                             LSTM underwater odometry to computer vision on the factory floor. That background is why I
                             care about systems that hold up under real-world data: noisy, out-of-order, and never quite
                             what the spec promised.
                         </p>
                     </div>
-                    <aside class="about__de" lang="de" aria-label="Kurzprofil auf Deutsch">
-                        <p class="about__de-k">Kurzprofil &middot; Deutsch</p>
-                        <p>
+                    <aside class="about__de" aria-labelledby="about-short" data-i18n="about.short">
+                        <p class="about__de-k" id="about-short">Kurzprofil &middot; Deutsch</p>
+                        <p lang="de">
                             Masterstudentin der Automation &amp; Robotik an der TU Dortmund und Werkstudentin bei Wilo
                             SE (Programmierung &amp; Datenanalyse mit Databricks und PySpark). Eigene Projekte zu
                             RAG-Systemen und agentischer KI. Ich suche eine Vollzeitstelle als AI Engineer oder Data
@@ -143,11 +147,11 @@
         <section class="section" id="skills" aria-labelledby="skills-title">
             <div class="wrap">
                 <header class="section__head reveal">
-                    <h2 id="skills-title">Skills</h2>
+                    <h2 id="skills-title" data-i18n="h.skills">Skills</h2>
                 </header>
                 <div class="skills reveal">
                     <div class="skill">
-                        <h3>AI, ML &amp; GenAI</h3>
+                        <h3 data-i18n="sk.ai">AI, ML &amp; GenAI</h3>
                         <ul class="chips">
                             <li class="is-key">RAG systems</li>
                             <li class="is-key">LangChain / LangGraph</li>
@@ -163,7 +167,7 @@
                         </ul>
                     </div>
                     <div class="skill">
-                        <h3>Data &amp; Development</h3>
+                        <h3 data-i18n="sk.data">Data &amp; Development</h3>
                         <ul class="chips">
                             <li class="is-key">Python</li>
                             <li class="is-key">Databricks</li>
@@ -193,7 +197,7 @@
                         </ul>
                     </div>
                     <div class="skill">
-                        <h3>Robotics &amp; Autonomous Systems</h3>
+                        <h3 data-i18n="sk.robotics">Robotics &amp; Autonomous Systems</h3>
                         <ul class="chips">
                             <li>ROS / ROS2</li>
                             <li>MoveIt</li>
@@ -205,7 +209,7 @@
                         </ul>
                     </div>
                     <div class="skill">
-                        <h3>Industrial Engineering</h3>
+                        <h3 data-i18n="sk.industrial">Industrial Engineering</h3>
                         <ul class="chips">
                             <li>PCB design</li>
                             <li>Embedded systems</li>
@@ -217,8 +221,8 @@
                         </ul>
                     </div>
                     <div class="skill">
-                        <h3>Languages</h3>
-                        <ul class="chips">
+                        <h3 data-i18n="sk.lang">Languages</h3>
+                        <ul class="chips" data-i18n="sk.langlist">
                             <li>English (C2)</li>
                             <li>German (B1 certified, B2 in progress)</li>
                             <li>Tamil (native)</li>
@@ -232,15 +236,15 @@
         <section class="section" id="education" aria-labelledby="education-title">
             <div class="wrap">
                 <header class="section__head reveal">
-                    <h2 id="education-title">Education</h2>
+                    <h2 id="education-title" data-i18n="h.education">Education</h2>
                 </header>
                 <div class="edu">
                     <article class="edu__item reveal">
                         <img src="assets/tu-dortmund.jpg" alt="TU Dortmund University logo" width="56" height="56">
                         <div>
-                            <p class="kicker">Oct 2022 &ndash; Present</p>
+                            <p class="kicker" data-i18n="edu.tu.when">Oct 2022 &ndash; Present</p>
                             <h3>M.Sc. Automation &amp; Robotics</h3>
-                            <p class="edu__school">TU Dortmund University, Germany</p>
+                            <p class="edu__school" data-i18n="edu.tu.school">TU Dortmund University, Germany</p>
                             <ul class="tags" aria-label="Focus areas">
                                 <li>Robotics</li>
                                 <li>Control systems</li>
@@ -255,7 +259,7 @@
                         <div>
                             <p class="kicker">2018 &ndash; 2022</p>
                             <h3>B.E. Robotics &amp; Automation</h3>
-                            <p class="edu__school">PSG College of Technology, Coimbatore, India</p>
+                            <p class="edu__school" data-i18n="edu.psg.school">PSG College of Technology, Coimbatore, India</p>
                             <ul class="tags" aria-label="Focus areas">
                                 <li>Robotics</li>
                                 <li>Embedded systems</li>
@@ -272,17 +276,17 @@
         <section class="section" id="experience" aria-labelledby="experience-title">
             <div class="wrap">
                 <header class="section__head reveal">
-                    <h2 id="experience-title">Experience</h2>
+                    <h2 id="experience-title" data-i18n="h.experience">Experience</h2>
                 </header>
 
                 <ol class="timeline">
                     <li class="job reveal">
-                        <div class="job__when">Dec 2025 &ndash; Present</div>
+                        <div class="job__when" data-i18n="job.wilo.when">Dec 2025 &ndash; Present</div>
                         <div class="job__body">
                             <div class="job__head">
                                 <img src="assets/wilo-logo.jpg" alt="" class="job__logo" width="44" height="44">
                                 <div>
-                                    <h3>Working Student, Programming &amp; Data Analysis</h3>
+                                    <h3 data-i18n="job.wilo.title">Working Student, Programming &amp; Data Analysis</h3>
                                     <p class="job__org">Wilo SE, Global R&amp;D &middot; Dortmund</p>
                                 </div>
                             </div>
@@ -315,12 +319,12 @@
                     </li>
 
                     <li class="job reveal">
-                        <div class="job__when">Nov 2024 &ndash; Jun 2025</div>
+                        <div class="job__when" data-i18n="job.thesis.when">Nov 2024 &ndash; Jun 2025</div>
                         <div class="job__body">
                             <div class="job__head">
                                 <img src="assets/tu-dortmund.jpg" alt="" class="job__logo" width="44" height="44">
                                 <div>
-                                    <h3>Master Thesis Student</h3>
+                                    <h3 data-i18n="job.thesis.title">Master Thesis Student</h3>
                                     <p class="job__org">TU Dortmund University</p>
                                 </div>
                             </div>
@@ -339,12 +343,12 @@
                     </li>
 
                     <li class="job reveal">
-                        <div class="job__when">Jun 2024 &ndash; May 2025</div>
+                        <div class="job__when" data-i18n="job.ra.when">Jun 2024 &ndash; May 2025</div>
                         <div class="job__body">
                             <div class="job__head">
                                 <img src="assets/tu-dortmund.jpg" alt="" class="job__logo" width="44" height="44">
                                 <div>
-                                    <h3>Research Assistant</h3>
+                                    <h3 data-i18n="job.ra.title">Research Assistant</h3>
                                     <p class="job__org">TU Dortmund University, Information Processing Laboratory</p>
                                 </div>
                             </div>
@@ -358,12 +362,12 @@
                     </li>
 
                     <li class="job reveal">
-                        <div class="job__when">Dec 2021 &ndash; May 2022</div>
+                        <div class="job__when" data-i18n="job.aatek.when">Dec 2021 &ndash; May 2022</div>
                         <div class="job__body">
                             <div class="job__head">
                                 <img src="assets/aatek-robo.jpg" alt="" class="job__logo" width="44" height="44">
                                 <div>
-                                    <h3>Project Intern</h3>
+                                    <h3 data-i18n="job.aatek.title">Project Intern</h3>
                                     <p class="job__org">AAtek Robo Private Limited &middot; Coimbatore, India</p>
                                 </div>
                             </div>
@@ -387,7 +391,7 @@
         <section class="section" id="projects" aria-labelledby="projects-title">
             <div class="wrap">
                 <header class="section__head reveal">
-                    <h2 id="projects-title">Projects</h2>
+                    <h2 id="projects-title" data-i18n="h.projects">Projects</h2>
                 </header>
                 <div class="projs">
                     <article class="proj reveal">
@@ -492,12 +496,12 @@
         <section class="section" id="credentials" aria-labelledby="credentials-title">
             <div class="wrap">
                 <header class="section__head reveal">
-                    <h2 id="credentials-title">Publications &amp; Certifications</h2>
+                    <h2 id="credentials-title" data-i18n="h.credentials">Publications &amp; Certifications</h2>
                 </header>
 
                 <div class="creds">
                     <div class="creds__col reveal">
-                        <h3 class="creds__h">Publications</h3>
+                        <h3 class="creds__h" data-i18n="cr.pub">Publications</h3>
                         <ul class="ledger ledger--plain">
                             <li>
                                 <div>
@@ -520,7 +524,7 @@
                     </div>
 
                     <div class="creds__col reveal">
-                        <h3 class="creds__h">Certifications</h3>
+                        <h3 class="creds__h" data-i18n="cr.cert">Certifications</h3>
                         <ul class="ledger ledger--plain">
                             <li>
                                 <div>
@@ -600,10 +604,10 @@
             <div class="wrap contact__grid reveal">
                 <div>
                     <header class="section__head section__head--inline">
-                        <h2 id="contact-title">Contact</h2>
+                        <h2 id="contact-title" data-i18n="h.contact">Contact</h2>
                     </header>
-                    <p class="contact__big">Open to full-time roles as an AI Engineer or Data Scientist.</p>
-                    <p class="contact__text">
+                    <p class="contact__big" data-i18n="ct.big">Open to full-time roles as an AI Engineer or Data Scientist.</p>
+                    <p class="contact__text" data-i18n="ct.text">
                         I am looking for a full-time position in Germany, preferably in the Rhein-Main region
                         (Darmstadt, Frankfurt), where I am moving in February 2027, or remote. I am happy to talk about
                         RAG systems, data pipelines on Databricks, or any of the projects above.
@@ -612,8 +616,8 @@
                 </div>
                 <dl class="contact__list">
                     <div>
-                        <dt>Location</dt>
-                        <dd>Dortmund, Germany (moving to Rhein-Main, Feb 2027)</dd>
+                        <dt data-i18n="ct.loc.k">Location</dt>
+                        <dd data-i18n="ct.loc.v">Dortmund, Germany (moving to Rhein-Main, Feb 2027)</dd>
                     </div>
                     <div>
                         <dt>LinkedIn</dt>
@@ -626,8 +630,8 @@
                                 rel="noopener noreferrer">SushmithaGovindaraj</a></dd>
                     </div>
                     <div>
-                        <dt>CV</dt>
-                        <dd><a href="assets/Sushmitha_Govindaraj_CV_general.pdf" target="_blank" rel="noopener">Download
+                        <dt data-i18n="ct.cv.k">CV</dt>
+                        <dd><a href="assets/Sushmitha_Govindaraj_CV_general.pdf" target="_blank" rel="noopener" data-i18n="ct.cv.v">Download
                                 PDF (English)</a></dd>
                     </div>
                 </dl>
@@ -638,10 +642,11 @@
     <footer class="site-footer">
         <div class="wrap site-footer__inner">
             <p>&copy; 2026 Sushmitha Govindaraj</p>
-            <a href="#top" class="text-link">Back to top</a>
+            <a href="#top" class="text-link" data-i18n="top">Back to top</a>
         </div>
     </footer>
 
+    <script src="i18n-de.js"></script>
     <script src="script.js"></script>
 </body>
 
