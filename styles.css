@@ -439,7 +439,7 @@ a:hover {
 
 /* ---------- sections ---------- */
 .section {
-  padding: clamp(64px, 9vw, 112px) 0;
+  padding: clamp(36px, 4.5vw, 56px) 0;
 }
 
 .section--tint {
@@ -453,8 +453,8 @@ a:hover {
   grid-template-columns: auto 1fr;
   align-items: baseline;
   column-gap: 18px;
-  margin-bottom: clamp(32px, 5vw, 56px);
-  padding-bottom: 18px;
+  margin-bottom: clamp(24px, 3.5vw, 40px);
+  padding-bottom: 16px;
   border-bottom: 1px solid var(--rule-strong);
 }
 
