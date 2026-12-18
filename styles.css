@@ -1121,6 +1121,11 @@ main {
   transition: transform var(--transition-slow);
 }
 
+/* real app screenshots: show the top of the UI instead of the centre */
+.project-card__image img[src*="-app.png"] {
+  object-position: top left;
+}
+
 .project-card:hover .project-card__image img {
   transform: scale(1.05);
 }
@@ -1214,6 +1219,22 @@ main {
   line-height: 1.6;
   margin-bottom: var(--space-lg);
   padding: 0 var(--space-xl);
+}
+
+.project-card__result {
+  margin: calc(-1 * var(--space-sm)) var(--space-xl) var(--space-lg);
+  padding: var(--space-sm) var(--space-md);
+  border-left: 3px solid var(--color-primary);
+  background: rgba(168, 85, 247, 0.08);
+  border-radius: 0 4px 4px 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.project-card__result strong {
+  color: var(--color-primary);
+  font-family: var(--font-mono);
 }
 
 .project-card__tech {
