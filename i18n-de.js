@@ -78,6 +78,10 @@ window.I18N_DE = Object.freeze({
 
   'cr.pub': 'Veröffentlichungen',
   'cr.cert': 'Zertifikate',
+  'cr.ref': 'Referenzen',
+  'cr.ref.wilo':
+    '<strong>Zwischenzeugnis</strong><span>Wilo SE, Global R&amp;D &middot; auf Anfrage erhältlich</span>',
+  'cr.ref.when': 'Aug. 2026',
 
   'ct.big': 'Offen für Vollzeitstellen als AI Engineer oder Data Scientist.',
   'ct.text':
