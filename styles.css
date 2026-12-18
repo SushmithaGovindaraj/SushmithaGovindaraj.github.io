@@ -439,7 +439,7 @@ a:hover {
 
 /* ---------- sections ---------- */
 .section {
-  padding: clamp(36px, 4.5vw, 56px) 0;
+  padding: clamp(28px, 3.5vw, 44px) 0;
 }
 
 .section--tint {
