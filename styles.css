@@ -428,9 +428,11 @@ html:not(.js) .lang {
   margin-left: -8px;
 }
 
+/* top-aligned with the name, so the whole photo is visible without scrolling */
 .hero__portrait {
   position: relative;
   margin: 0;
+  align-self: start;
   justify-self: center;
   width: min(100%, 360px);
 }
