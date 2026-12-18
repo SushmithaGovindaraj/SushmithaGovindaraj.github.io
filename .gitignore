@@ -48,5 +48,5 @@ yarn.lock
 design-system/**/*.tmp
 design-system/**/*.log
 
-# Agent files (optional - uncomment if you want to exclude)
-# .agent/
+# Local AI tooling (not part of the site)
+.agent/
