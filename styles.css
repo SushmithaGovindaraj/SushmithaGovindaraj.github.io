@@ -311,7 +311,7 @@ html:not(.js) .lang {
 /* ---------- hero ---------- */
 .hero {
   position: relative;
-  padding: clamp(48px, 8vw, 96px) 0 clamp(40px, 6vw, 72px);
+  padding: 0 0 clamp(40px, 6vw, 72px);
   overflow: hidden;
 }
 
@@ -329,11 +329,21 @@ html:not(.js) .lang {
   pointer-events: none;
 }
 
-.hero__grid {
+/* The first screen shows only name, intro and photo: this block is exactly one screen
+   high (minus the 68px header), and the key facts start just below it. */
+.hero__grid,
+.hero__more {
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
-  gap: clamp(32px, 6vw, 80px);
+  column-gap: clamp(32px, 6vw, 80px);
+}
+
+.hero__grid {
+  min-height: calc(100vh - 68px);
+  min-height: calc(100svh - 68px);
+  padding-top: 32px;
+  padding-bottom: 32px;
   align-items: center;
 }
 
@@ -388,7 +398,7 @@ html:not(.js) .lang {
   max-width: 34em;
   font-size: 1.15rem;
   color: var(--ink-2);
-  margin-bottom: 28px;
+  margin-bottom: 0;
 }
 
 .facts {
@@ -428,11 +438,9 @@ html:not(.js) .lang {
   margin-left: -8px;
 }
 
-/* top-aligned with the name, so the whole photo is visible without scrolling */
 .hero__portrait {
   position: relative;
   margin: 0;
-  align-self: start;
   justify-self: center;
   width: min(100%, 360px);
 }
@@ -1114,6 +1122,7 @@ html:not(.js) .lang {
   }
 
   .hero__grid,
+  .hero__more,
   .about,
   .creds,
   .contact__grid {
