@@ -645,14 +645,15 @@ html:not(.js) .lang {
   list-style: none;
 }
 
+/* same look as the skill chips: outline only, no fill */
 .tags li {
-  padding: 3px 10px;
+  padding: 3px 11px;
   border: 1px solid var(--rule-strong);
   border-radius: 999px;
-  background: var(--surface);
-  font-family: var(--mono);
-  font-size: 0.75rem;
-  color: var(--ink-2);
+  background: transparent;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--ink);
 }
 
 /* ---------- projects ---------- */
