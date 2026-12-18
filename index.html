@@ -28,6 +28,13 @@
 </head>
 
 <body>
+    <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3E4A60"/></marker>
+            <marker id="arr-t" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008C82"/></marker>
+            <pattern id="dgrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#16213A" stroke-opacity="0.07"/></pattern>
+        </defs>
+    </svg>
     <a class="skip-link" href="#main">Skip to content</a>
 
     <!-- Header -->
@@ -397,10 +404,7 @@
 
                 <!-- Hybrid-RAG -->
                 <article class="case reveal">
-                    <a class="case__shot" href="https://github.com/SushmithaGovindaraj/Hybrid-RAG-Multi-Paper-Research-System"
-                        target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-                        <img src="assets/project-hybrid-rag-app.png" alt="" loading="lazy" width="1360" height="850">
-                    </a>
+                    <div class="case__shot"><svg class="diagram" viewBox="0 0 480 300" role="img" aria-label="Diagram: a question goes to vector search and BM25 keyword search, the two rankings are fused, and Claude writes a cited answer"><rect class="d-bg" width="480" height="300"/><rect class="d-grid" width="480" height="300"/><text class="d-title" x="20" y="34">HYBRID RETRIEVAL</text><rect class="d-box" x="16" y="128" width="92" height="44" rx="8"/><text class="d-t" x="62.0" y="150.0">Question</text><rect class="d-box" x="146" y="64" width="108" height="44" rx="8"/><text class="d-t" x="200.0" y="86.0">Vector search</text><text class="d-sub" x="200.0" y="124">embeddings</text><rect class="d-box" x="146" y="192" width="108" height="44" rx="8"/><text class="d-t" x="200.0" y="214.0">BM25</text><text class="d-sub" x="200.0" y="252">keywords</text><rect class="d-key" x="284" y="128" width="92" height="44" rx="8"/><text class="d-t" x="330.0" y="150.0">Rank fusion</text><text class="d-sub" x="330.0" y="188">RRF</text><rect class="d-box" x="400" y="128" width="66" height="44" rx="8"/><text class="d-t" x="433.0" y="150.0">Claude</text><text class="d-sub" x="433.0" y="188">cited answer</text><path class="d-line" marker-end="url(#arr)" d="M108 150 C128 150 126 86 144 86"/><path class="d-line" marker-end="url(#arr)" d="M108 150 C128 150 126 214 144 214"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M254 86 C272 86 268 150 282 150"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M254 214 C272 214 268 150 282 150"/><path class="d-line" marker-end="url(#arr)" d="M376 150 H398"/></svg></div>
                     <div class="case__body">
                         <p class="case__kicker">Advanced RAG &middot; 2025&ndash;2026</p>
                         <h3>Hybrid-RAG Research System</h3>
@@ -445,11 +449,7 @@
 
                 <!-- Industrial RAG -->
                 <article class="case case--flip reveal">
-                    <a class="case__shot" href="https://github.com/SushmithaGovindaraj/industrial-rag-assistant"
-                        target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-                        <img src="assets/project-industrial-rag-app.png" alt="" loading="lazy" width="1280"
-                            height="800">
-                    </a>
+                    <div class="case__shot"><svg class="diagram" viewBox="0 0 480 300" role="img" aria-label="Diagram: PDF manuals are split into chunks, indexed with TF-IDF in FAISS, and Claude answers with sources; retrieval also runs alone in demo mode"><rect class="d-bg" width="480" height="300"/><rect class="d-grid" width="480" height="300"/><text class="d-title" x="20" y="34">DOCUMENT QA PIPELINE</text><rect class="d-box" x="30" y="104" width="54" height="70" rx="5"/><rect class="d-box" x="23" y="111" width="54" height="70" rx="5"/><rect class="d-box" x="16" y="118" width="54" height="70" rx="5"/><path class="d-line d-thin" d="M26 136 H60 M26 146 H60 M26 156 H52 M26 166 H58"/><text class="d-sub" x="46" y="210">manuals (PDF)</text><rect class="d-box" x="106" y="128" width="76" height="44" rx="8"/><text class="d-t" x="144.0" y="150.0">Chunks</text><rect class="d-key" x="210" y="128" width="120" height="44" rx="8"/><text class="d-t" x="270.0" y="150.0">TF-IDF + FAISS</text><rect class="d-box" x="358" y="128" width="106" height="44" rx="8"/><text class="d-t" x="411.0" y="150.0">Claude</text><text class="d-sub" x="411.0" y="188">answer + sources</text><path class="d-line" marker-end="url(#arr)" d="M86 150 H104"/><path class="d-line" marker-end="url(#arr)" d="M182 150 H208"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M330 150 H356"/><path class="d-line d-dash" marker-end="url(#arr)" d="M270 172 V222"/><text class="d-sub" x="270" y="242">retrieval-only demo mode</text></svg></div>
                     <div class="case__body">
                         <p class="case__kicker">GenAI &middot; Nov&ndash;Dec 2025</p>
                         <h3>Industrial RAG Assistant</h3>
@@ -488,7 +488,7 @@
                 <!-- Other projects -->
                 <div class="cards">
                     <article class="card reveal">
-                        <div class="card__img"><img src="assets/project-sonar-slam.png" alt="" loading="lazy" width="800" height="450"></div>
+                        <div class="card__img"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Illustration: a vessel at the surface sends sonar pulses down to the seabed"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><text class="d-title" x="20" y="30">GNSS-FREE LOCALIZATION</text><path class="d-line d-thin" d="M0 70 Q25 64 50 70 T100 70 T150 70 T200 70 T250 70 T300 70 T350 70 T400 70"/><path class="d-line d-dash" d="M24 58 C70 46 110 66 150 64"/><path class="d-box" d="M150 58 H250 L236 80 H164 Z"/><path class="d-line d-line--key" d="M172 108 Q200 122 228 108"/><path class="d-line d-line--key d-fade1" d="M156 134 Q200 156 244 134"/><path class="d-line d-line--key d-fade2" d="M140 160 Q200 190 260 160"/><path class="d-soft" d="M0 196 Q60 182 120 194 T240 190 T400 186 V225 H0 Z"/><text class="d-sub d-left" x="268" y="52">IMU &#183; DVL &#183; sonar</text></svg></div>
                         <p class="case__kicker">Master Thesis &middot; 2024&ndash;2025</p>
                         <h3>Sonar-Based SLAM for Autonomous Vessels</h3>
                         <p>GNSS-free localization using sensor fusion (IMU + DVL + sonar), with an LSTM network for
@@ -508,7 +508,7 @@
                     </article>
 
                     <article class="card reveal">
-                        <div class="card__img"><img src="assets/project-autonomous-agent.png" alt="" loading="lazy" width="800" height="450"></div>
+                        <div class="card__img"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Diagram: an agent plans, calls tools, analyses results in a loop, and writes a report"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><text class="d-title" x="20" y="30">LANGGRAPH AGENT</text><rect class="d-box" x="20" y="96" width="76" height="40" rx="8"/><text class="d-t" x="58.0" y="116.0">Plan</text><rect class="d-box" x="162" y="48" width="76" height="40" rx="8"/><text class="d-t" x="200.0" y="68.0">Tools</text><rect class="d-box" x="162" y="152" width="76" height="40" rx="8"/><text class="d-t" x="200.0" y="172.0">Analyse</text><rect class="d-key" x="304" y="96" width="76" height="40" rx="8"/><text class="d-t" x="342.0" y="116.0">Report</text><path class="d-line" marker-end="url(#arr)" d="M96 110 C126 110 132 68 160 68"/><path class="d-line" marker-end="url(#arr)" d="M200 88 V150"/><path class="d-line d-dash" marker-end="url(#arr)" d="M162 178 C120 178 70 168 58 138"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M238 172 C272 172 276 122 302 120"/></svg></div>
                         <p class="case__kicker">Agentic AI &middot; 2026</p>
                         <h3>Autonomous AI Research Agent</h3>
                         <p>A LangGraph agent that breaks a research question into steps, gathers and analyses
@@ -526,7 +526,7 @@
                     </article>
 
                     <article class="card reveal">
-                        <div class="card__img"><img src="assets/project-lane-detection.png" alt="" loading="lazy" width="800" height="450"></div>
+                        <div class="card__img"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Illustration: a road in perspective with the two detected lane lines and the region of interest"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><text class="d-title" x="20" y="30">CANNY + HOUGH</text><path class="d-line d-thin" d="M0 74 H400"/><path class="d-soft" d="M96 225 L186 74 H214 L304 225 Z"/><path class="d-line d-dash" d="M56 225 L168 100 H232 L344 225"/><path class="d-line" stroke-dasharray="10 10" d="M200 225 V78"/><path class="d-line d-line--key d-thick" d="M112 225 L188 78"/><path class="d-line d-line--key d-thick" d="M288 225 L212 78"/><text class="d-sub d-left" x="240" y="104">ROI</text></svg></div>
                         <p class="case__kicker">Computer Vision &middot; 2025&ndash;2026</p>
                         <h3>Advanced Lane Detection System</h3>
                         <p>Real-time computer vision for autonomous navigation using Canny edge detection, Hough
@@ -543,7 +543,7 @@
                     </article>
 
                     <article class="card reveal">
-                        <div class="card__img"><img src="assets/project-pcb.png" alt="" loading="lazy" width="800" height="450"></div>
+                        <div class="card__img"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Illustration: a circuit board with two chips and one highlighted high-speed signal trace"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><rect class="d-box" x="18" y="16" width="364" height="193" rx="10"/><text class="d-title" x="36" y="42">SIGNAL INTEGRITY</text><rect class="d-soft" x="60" y="66" width="70" height="70" rx="4"/><rect class="d-soft" x="272" y="76" width="64" height="52" rx="4"/><path class="d-line d-thin" d="M130 80 H180 V58 H272 M130 96 H210 V86 H272 M130 128 H170 V150 H300 V128"/><path class="d-line d-line--key d-thick" d="M130 112 H232 V104 H272"/><circle class="d-via" cx="180" cy="58" r="3.5"/><circle class="d-via" cx="210" cy="86" r="3.5"/><circle class="d-via" cx="232" cy="104" r="3.5"/><path class="d-line d-line--key" d="M60 180 q10 -16 20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/><text class="d-sub d-left" x="196" y="184">predicted with ML</text></svg></div>
                         <p class="case__kicker">Group project &middot; TU Dortmund &middot; 2023&ndash;2024</p>
                         <h3>AI-Based SI/PI-Compliant PCB Design</h3>
                         <p>Team project: ML models that predict signal integrity of high-speed PCB designs, trained on
