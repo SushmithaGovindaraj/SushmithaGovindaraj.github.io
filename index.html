@@ -147,7 +147,7 @@
         </section>
 
         <!-- Skills -->
-        <section class="section section--tint" id="skills" aria-labelledby="skills-title">
+        <section class="section" id="skills" aria-labelledby="skills-title">
             <div class="wrap">
                 <header class="section__head reveal">
                     <span class="section__num">02</span>
@@ -247,7 +247,7 @@
                     <article class="edu__item reveal">
                         <img src="assets/tu-dortmund.jpg" alt="TU Dortmund University logo" width="56" height="56">
                         <div>
-                            <p class="case__kicker">Oct 2022 &ndash; Present</p>
+                            <p class="kicker">Oct 2022 &ndash; Present</p>
                             <h3>M.Sc. Automation &amp; Robotics</h3>
                             <p class="edu__school">TU Dortmund University, Germany</p>
                             <ul class="tags" aria-label="Focus areas">
@@ -262,7 +262,7 @@
                     <article class="edu__item reveal">
                         <img src="assets/psglogo.png" alt="PSG College of Technology logo" width="56" height="56">
                         <div>
-                            <p class="case__kicker">2018 &ndash; 2022</p>
+                            <p class="kicker">2018 &ndash; 2022</p>
                             <h3>B.E. Robotics &amp; Automation</h3>
                             <p class="edu__school">PSG College of Technology, Coimbatore, India</p>
                             <ul class="tags" aria-label="Focus areas">
@@ -278,7 +278,7 @@
         </section>
 
         <!-- Experience -->
-        <section class="section section--tint" id="experience" aria-labelledby="experience-title">
+        <section class="section" id="experience" aria-labelledby="experience-title">
             <div class="wrap">
                 <header class="section__head reveal">
                     <span class="section__num">04</span>
@@ -399,80 +399,29 @@
                 <header class="section__head reveal">
                     <span class="section__num">05</span>
                     <h2 id="projects-title">Projects</h2>
-                    <p class="section__note">Each RAG project has tests and a published retrieval evaluation.</p>
                 </header>
-
-                <!-- Hybrid-RAG -->
-                <article class="case reveal">
-                    <div class="case__shot"><svg class="diagram" viewBox="0 0 480 300" role="img" aria-label="Diagram: a question goes to vector search and BM25 keyword search, the two rankings are fused, and Claude writes a cited answer"><rect class="d-bg" width="480" height="300"/><rect class="d-grid" width="480" height="300"/><text class="d-title" x="20" y="34">HYBRID RETRIEVAL</text><rect class="d-box" x="16" y="128" width="92" height="44" rx="8"/><text class="d-t" x="62.0" y="150.0">Question</text><rect class="d-box" x="146" y="64" width="108" height="44" rx="8"/><text class="d-t" x="200.0" y="86.0">Vector search</text><text class="d-sub" x="200.0" y="124">embeddings</text><rect class="d-box" x="146" y="192" width="108" height="44" rx="8"/><text class="d-t" x="200.0" y="214.0">BM25</text><text class="d-sub" x="200.0" y="252">keywords</text><rect class="d-key" x="284" y="128" width="92" height="44" rx="8"/><text class="d-t" x="330.0" y="150.0">Rank fusion</text><text class="d-sub" x="330.0" y="188">RRF</text><rect class="d-box" x="400" y="128" width="66" height="44" rx="8"/><text class="d-t" x="433.0" y="150.0">Claude</text><text class="d-sub" x="433.0" y="188">cited answer</text><path class="d-line" marker-end="url(#arr)" d="M108 150 C128 150 126 86 144 86"/><path class="d-line" marker-end="url(#arr)" d="M108 150 C128 150 126 214 144 214"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M254 86 C272 86 268 150 282 150"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M254 214 C272 214 268 150 282 150"/><path class="d-line" marker-end="url(#arr)" d="M376 150 H398"/></svg></div>
-                    <div class="case__body">
-                        <p class="case__kicker">Advanced RAG &middot; 2025&ndash;2026</p>
+                <div class="projs">
+                    <article class="proj reveal">
+                        <div class="proj__fig"><svg class="diagram" viewBox="0 0 480 300" role="img" aria-label="Diagram: a question goes to vector search and BM25 keyword search, the two rankings are fused, and Claude writes a cited answer"><rect class="d-bg" width="480" height="300"/><rect class="d-grid" width="480" height="300"/><text class="d-title" x="20" y="34">HYBRID RETRIEVAL</text><rect class="d-box" x="16" y="128" width="92" height="44" rx="8"/><text class="d-t" x="62.0" y="150.0">Question</text><rect class="d-box" x="146" y="64" width="108" height="44" rx="8"/><text class="d-t" x="200.0" y="86.0">Vector search</text><text class="d-sub" x="200.0" y="124">embeddings</text><rect class="d-box" x="146" y="192" width="108" height="44" rx="8"/><text class="d-t" x="200.0" y="214.0">BM25</text><text class="d-sub" x="200.0" y="252">keywords</text><rect class="d-key" x="284" y="128" width="92" height="44" rx="8"/><text class="d-t" x="330.0" y="150.0">Rank fusion</text><text class="d-sub" x="330.0" y="188">RRF</text><rect class="d-box" x="400" y="128" width="66" height="44" rx="8"/><text class="d-t" x="433.0" y="150.0">Claude</text><text class="d-sub" x="433.0" y="188">cited answer</text><path class="d-line" marker-end="url(#arr)" d="M108 150 C128 150 126 86 144 86"/><path class="d-line" marker-end="url(#arr)" d="M108 150 C128 150 126 214 144 214"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M254 86 C272 86 268 150 282 150"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M254 214 C272 214 268 150 282 150"/><path class="d-line" marker-end="url(#arr)" d="M376 150 H398"/></svg></div>
+                        <p class="kicker">Advanced RAG &middot; 2025&ndash;2026</p>
                         <h3>Hybrid-RAG Research System</h3>
-                        <p>
-                            Ask questions across several research papers and get answers with section-level citations.
-                            Retrieval combines vector search with BM25 keyword matching (reciprocal rank fusion);
-                            answers stream from the Claude API.
-                        </p>
-                        <figure class="meter" aria-labelledby="m1-cap">
-                            <figcaption id="m1-cap" class="meter__cap">hit@1 by retrieval mode &middot; 20 questions
-                            </figcaption>
-                            <div class="meter__row is-key" title="Hybrid: hit@1 0.90">
-                                <span class="meter__label">Hybrid</span>
-                                <span class="meter__track"><span class="meter__bar" style="--v:0.90"></span></span>
-                                <span class="meter__val">0.90</span>
-                            </div>
-                            <div class="meter__row" title="Vector only: hit@1 0.80">
-                                <span class="meter__label">Vector</span>
-                                <span class="meter__track"><span class="meter__bar" style="--v:0.80"></span></span>
-                                <span class="meter__val">0.80</span>
-                            </div>
-                            <div class="meter__row" title="BM25 only: hit@1 0.75">
-                                <span class="meter__label">BM25</span>
-                                <span class="meter__track"><span class="meter__bar" style="--v:0.75"></span></span>
-                                <span class="meter__val">0.75</span>
-                            </div>
-                            <p class="meter__note">MRR 0.93 hybrid vs 0.90 vector. Tested with pytest and GitHub
-                                Actions CI.</p>
-                        </figure>
+                        <p>Ask questions across several research papers and get answers with section-level citations. Retrieval combines vector search with BM25 keyword matching (reciprocal rank fusion); answers stream from the Claude API. On a 20-question test set, hybrid retrieval ranks the right passage first in 90% of cases (hit@1 0.90) versus 0.80 for vector search alone.</p>
                         <ul class="tags" aria-label="Tech">
                             <li>FastAPI</li>
                             <li>ChromaDB</li>
                             <li>BM25</li>
                             <li>Claude API</li>
-                            <li>SSE streaming</li>
+                            <li>pytest &amp; CI</li>
                         </ul>
-                        <a class="arrow-link"
-                            href="https://github.com/SushmithaGovindaraj/Hybrid-RAG-Multi-Paper-Research-System"
-                            target="_blank" rel="noopener noreferrer">View code and evaluation</a>
-                    </div>
-                </article>
-
-                <!-- Industrial RAG -->
-                <article class="case case--flip reveal">
-                    <div class="case__shot"><svg class="diagram" viewBox="0 0 480 300" role="img" aria-label="Diagram: PDF manuals are split into chunks, indexed with TF-IDF in FAISS, and Claude answers with sources; retrieval also runs alone in demo mode"><rect class="d-bg" width="480" height="300"/><rect class="d-grid" width="480" height="300"/><text class="d-title" x="20" y="34">DOCUMENT QA PIPELINE</text><rect class="d-box" x="30" y="104" width="54" height="70" rx="5"/><rect class="d-box" x="23" y="111" width="54" height="70" rx="5"/><rect class="d-box" x="16" y="118" width="54" height="70" rx="5"/><path class="d-line d-thin" d="M26 136 H60 M26 146 H60 M26 156 H52 M26 166 H58"/><text class="d-sub" x="46" y="210">manuals (PDF)</text><rect class="d-box" x="106" y="128" width="76" height="44" rx="8"/><text class="d-t" x="144.0" y="150.0">Chunks</text><rect class="d-key" x="210" y="128" width="120" height="44" rx="8"/><text class="d-t" x="270.0" y="150.0">TF-IDF + FAISS</text><rect class="d-box" x="358" y="128" width="106" height="44" rx="8"/><text class="d-t" x="411.0" y="150.0">Claude</text><text class="d-sub" x="411.0" y="188">answer + sources</text><path class="d-line" marker-end="url(#arr)" d="M86 150 H104"/><path class="d-line" marker-end="url(#arr)" d="M182 150 H208"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M330 150 H356"/><path class="d-line d-dash" marker-end="url(#arr)" d="M270 172 V222"/><text class="d-sub" x="270" y="242">retrieval-only demo mode</text></svg></div>
-                    <div class="case__body">
-                        <p class="case__kicker">GenAI &middot; Nov&ndash;Dec 2025</p>
-                        <h3>Industrial RAG Assistant</h3>
-                        <p>
-                            Question answering over technical manuals with source citations, using TF-IDF vectors in
-                            FAISS and the Claude API. Runs in Docker and has a retrieval-only demo mode that needs no
-                            API key.
+                        <p class="proj__links">
+                            <a class="arrow-link" href="https://github.com/SushmithaGovindaraj/Hybrid-RAG-Multi-Paper-Research-System" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </p>
-                        <figure class="meter" aria-labelledby="m2-cap">
-                            <figcaption id="m2-cap" class="meter__cap">hit@3 by question type &middot; 18 questions
-                            </figcaption>
-                            <div class="meter__row is-key" title="Direct questions: hit@3 1.00">
-                                <span class="meter__label">Direct</span>
-                                <span class="meter__track"><span class="meter__bar" style="--v:1"></span></span>
-                                <span class="meter__val">1.00</span>
-                            </div>
-                            <div class="meter__row" title="Reworded questions: hit@3 0.60">
-                                <span class="meter__label">Reworded</span>
-                                <span class="meter__track"><span class="meter__bar" style="--v:0.60"></span></span>
-                                <span class="meter__val">0.60</span>
-                            </div>
-                            <p class="meter__note">The gap shows where keyword-based retrieval stops working.</p>
-                        </figure>
+                    </article>
+                    <article class="proj reveal">
+                        <div class="proj__fig"><svg class="diagram" viewBox="0 0 480 300" role="img" aria-label="Diagram: PDF manuals are split into chunks, indexed with TF-IDF in FAISS, and Claude answers with sources; retrieval also runs alone in demo mode"><rect class="d-bg" width="480" height="300"/><rect class="d-grid" width="480" height="300"/><text class="d-title" x="20" y="34">DOCUMENT QA PIPELINE</text><rect class="d-box" x="30" y="104" width="54" height="70" rx="5"/><rect class="d-box" x="23" y="111" width="54" height="70" rx="5"/><rect class="d-box" x="16" y="118" width="54" height="70" rx="5"/><path class="d-line d-thin" d="M26 136 H60 M26 146 H60 M26 156 H52 M26 166 H58"/><text class="d-sub" x="46" y="210">manuals (PDF)</text><rect class="d-box" x="106" y="128" width="76" height="44" rx="8"/><text class="d-t" x="144.0" y="150.0">Chunks</text><rect class="d-key" x="210" y="128" width="120" height="44" rx="8"/><text class="d-t" x="270.0" y="150.0">TF-IDF + FAISS</text><rect class="d-box" x="358" y="128" width="106" height="44" rx="8"/><text class="d-t" x="411.0" y="150.0">Claude</text><text class="d-sub" x="411.0" y="188">answer + sources</text><path class="d-line" marker-end="url(#arr)" d="M86 150 H104"/><path class="d-line" marker-end="url(#arr)" d="M182 150 H208"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M330 150 H356"/><path class="d-line d-dash" marker-end="url(#arr)" d="M270 172 V222"/><text class="d-sub" x="270" y="242">retrieval-only demo mode</text></svg></div>
+                        <p class="kicker">GenAI &middot; Nov&ndash;Dec 2025</p>
+                        <h3>Industrial RAG Assistant</h3>
+                        <p>Question answering over technical manuals with source citations, using TF-IDF vectors in FAISS and the Claude API. Runs in Docker and has a retrieval-only demo mode. Evaluated on 18 questions: hit@3 1.00 on direct questions and 0.60 on reworded ones, which shows where keyword retrieval stops working.</p>
                         <ul class="tags" aria-label="Tech">
                             <li>Claude API</li>
                             <li>FAISS</li>
@@ -480,83 +429,68 @@
                             <li>Streamlit</li>
                             <li>Docker</li>
                         </ul>
-                        <a class="arrow-link" href="https://github.com/SushmithaGovindaraj/industrial-rag-assistant"
-                            target="_blank" rel="noopener noreferrer">View code and evaluation</a>
-                    </div>
-                </article>
-
-                <!-- Other projects -->
-                <div class="cards">
-                    <article class="card reveal">
-                        <div class="card__img"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Illustration: a vessel at the surface sends sonar pulses down to the seabed"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><text class="d-title" x="20" y="30">GNSS-FREE LOCALIZATION</text><path class="d-line d-thin" d="M0 70 Q25 64 50 70 T100 70 T150 70 T200 70 T250 70 T300 70 T350 70 T400 70"/><path class="d-line d-dash" d="M24 58 C70 46 110 66 150 64"/><path class="d-box" d="M150 58 H250 L236 80 H164 Z"/><path class="d-line d-line--key" d="M172 108 Q200 122 228 108"/><path class="d-line d-line--key d-fade1" d="M156 134 Q200 156 244 134"/><path class="d-line d-line--key d-fade2" d="M140 160 Q200 190 260 160"/><path class="d-soft" d="M0 196 Q60 182 120 194 T240 190 T400 186 V225 H0 Z"/><text class="d-sub d-left" x="268" y="52">IMU &#183; DVL &#183; sonar</text></svg></div>
-                        <p class="case__kicker">Master Thesis &middot; 2024&ndash;2025</p>
+                        <p class="proj__links">
+                            <a class="arrow-link" href="https://github.com/SushmithaGovindaraj/industrial-rag-assistant" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </p>
+                    </article>
+                    <article class="proj reveal">
+                        <div class="proj__fig"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Illustration: a vessel at the surface sends sonar pulses down to the seabed"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><text class="d-title" x="20" y="30">GNSS-FREE LOCALIZATION</text><path class="d-line d-thin" d="M0 70 Q25 64 50 70 T100 70 T150 70 T200 70 T250 70 T300 70 T350 70 T400 70"/><path class="d-line d-dash" d="M24 58 C70 46 110 66 150 64"/><path class="d-box" d="M150 58 H250 L236 80 H164 Z"/><path class="d-line d-line--key" d="M172 108 Q200 122 228 108"/><path class="d-line d-line--key d-fade1" d="M156 134 Q200 156 244 134"/><path class="d-line d-line--key d-fade2" d="M140 160 Q200 190 260 160"/><path class="d-soft" d="M0 196 Q60 182 120 194 T240 190 T400 186 V225 H0 Z"/><text class="d-sub d-left" x="268" y="52">IMU &#183; DVL &#183; sonar</text></svg></div>
+                        <p class="kicker">Master Thesis &middot; 2024&ndash;2025</p>
                         <h3>Sonar-Based SLAM for Autonomous Vessels</h3>
-                        <p>GNSS-free localization using sensor fusion (IMU + DVL + sonar), with an LSTM network for
-                            underwater odometry in ROS2.</p>
+                        <p>GNSS-free localization for autonomous vessels using sensor fusion of IMU, DVL and sonar in ROS2, with an LSTM network that improves underwater odometry.</p>
                         <ul class="tags" aria-label="Tech">
                             <li>ROS2</li>
                             <li>Python</li>
                             <li>LSTM</li>
                             <li>Sensor fusion</li>
                         </ul>
-                        <p class="card__links">
+                        <p class="proj__links">
                             <a class="arrow-link" href="assets/Thesis.pdf" target="_blank" rel="noopener">Thesis</a>
-                            <a class="arrow-link"
-                                href="https://github.com/SushmithaGovindaraj/Extended-Sonar-based-SLAM-for-GNSS-free-Localization-of-Autonomous-Vessels"
-                                target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a class="arrow-link" href="https://github.com/SushmithaGovindaraj/Extended-Sonar-based-SLAM-for-GNSS-free-Localization-of-Autonomous-Vessels" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </p>
                     </article>
-
-                    <article class="card reveal">
-                        <div class="card__img"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Diagram: an agent plans, calls tools, analyses results in a loop, and writes a report"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><text class="d-title" x="20" y="30">LANGGRAPH AGENT</text><rect class="d-box" x="20" y="96" width="76" height="40" rx="8"/><text class="d-t" x="58.0" y="116.0">Plan</text><rect class="d-box" x="162" y="48" width="76" height="40" rx="8"/><text class="d-t" x="200.0" y="68.0">Tools</text><rect class="d-box" x="162" y="152" width="76" height="40" rx="8"/><text class="d-t" x="200.0" y="172.0">Analyse</text><rect class="d-key" x="304" y="96" width="76" height="40" rx="8"/><text class="d-t" x="342.0" y="116.0">Report</text><path class="d-line" marker-end="url(#arr)" d="M96 110 C126 110 132 68 160 68"/><path class="d-line" marker-end="url(#arr)" d="M200 88 V150"/><path class="d-line d-dash" marker-end="url(#arr)" d="M162 178 C120 178 70 168 58 138"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M238 172 C272 172 276 122 302 120"/></svg></div>
-                        <p class="case__kicker">Agentic AI &middot; 2026</p>
+                    <article class="proj reveal">
+                        <div class="proj__fig"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Diagram: an agent plans, calls tools, analyses results in a loop, and writes a report"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><text class="d-title" x="20" y="30">LANGGRAPH AGENT</text><rect class="d-box" x="20" y="96" width="76" height="40" rx="8"/><text class="d-t" x="58.0" y="116.0">Plan</text><rect class="d-box" x="162" y="48" width="76" height="40" rx="8"/><text class="d-t" x="200.0" y="68.0">Tools</text><rect class="d-box" x="162" y="152" width="76" height="40" rx="8"/><text class="d-t" x="200.0" y="172.0">Analyse</text><rect class="d-key" x="304" y="96" width="76" height="40" rx="8"/><text class="d-t" x="342.0" y="116.0">Report</text><path class="d-line" marker-end="url(#arr)" d="M96 110 C126 110 132 68 160 68"/><path class="d-line" marker-end="url(#arr)" d="M200 88 V150"/><path class="d-line d-dash" marker-end="url(#arr)" d="M162 178 C120 178 70 168 58 138"/><path class="d-line d-line--key" marker-end="url(#arr-t)" d="M238 172 C272 172 276 122 302 120"/></svg></div>
+                        <p class="kicker">Agentic AI &middot; 2026</p>
                         <h3>Autonomous AI Research Agent</h3>
-                        <p>A LangGraph agent that breaks a research question into steps, gathers and analyses
-                            information with tools, and produces a report with charts, using the Claude API.</p>
+                        <p>A LangGraph agent that breaks a research question into steps, gathers and analyses information with tools, and produces a report with charts, using the Claude API.</p>
                         <ul class="tags" aria-label="Tech">
                             <li>LangGraph</li>
                             <li>Claude API</li>
                             <li>Python</li>
                             <li>Streamlit</li>
                         </ul>
-                        <p class="card__links">
-                            <a class="arrow-link" href="https://github.com/SushmithaGovindaraj/Autonomous-AI-Research-Agent"
-                                target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <p class="proj__links">
+                            <a class="arrow-link" href="https://github.com/SushmithaGovindaraj/Autonomous-AI-Research-Agent" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </p>
                     </article>
-
-                    <article class="card reveal">
-                        <div class="card__img"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Illustration: a road in perspective with the two detected lane lines and the region of interest"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><text class="d-title" x="20" y="30">CANNY + HOUGH</text><path class="d-line d-thin" d="M0 74 H400"/><path class="d-soft" d="M96 225 L186 74 H214 L304 225 Z"/><path class="d-line d-dash" d="M56 225 L168 100 H232 L344 225"/><path class="d-line" stroke-dasharray="10 10" d="M200 225 V78"/><path class="d-line d-line--key d-thick" d="M112 225 L188 78"/><path class="d-line d-line--key d-thick" d="M288 225 L212 78"/><text class="d-sub d-left" x="240" y="104">ROI</text></svg></div>
-                        <p class="case__kicker">Computer Vision &middot; 2025&ndash;2026</p>
+                    <article class="proj reveal">
+                        <div class="proj__fig"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Illustration: a road in perspective with the two detected lane lines and the region of interest"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><text class="d-title" x="20" y="30">CANNY + HOUGH</text><path class="d-line d-thin" d="M0 74 H400"/><path class="d-soft" d="M96 225 L186 74 H214 L304 225 Z"/><path class="d-line d-dash" d="M56 225 L168 100 H232 L344 225"/><path class="d-line" stroke-dasharray="10 10" d="M200 225 V78"/><path class="d-line d-line--key d-thick" d="M112 225 L188 78"/><path class="d-line d-line--key d-thick" d="M288 225 L212 78"/><text class="d-sub d-left" x="240" y="104">ROI</text></svg></div>
+                        <p class="kicker">Computer Vision &middot; 2025&ndash;2026</p>
                         <h3>Advanced Lane Detection System</h3>
-                        <p>Real-time computer vision for autonomous navigation using Canny edge detection, Hough
-                            transform, ROI masking, and temporal smoothing.</p>
+                        <p>Real-time computer vision for autonomous navigation using Canny edge detection, Hough transform, region-of-interest masking and temporal smoothing.</p>
                         <ul class="tags" aria-label="Tech">
                             <li>OpenCV</li>
                             <li>Python</li>
                             <li>Computer vision</li>
                         </ul>
-                        <p class="card__links">
-                            <a class="arrow-link" href="https://github.com/SushmithaGovindaraj/Advanced-Lane-Detection-System"
-                                target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <p class="proj__links">
+                            <a class="arrow-link" href="https://github.com/SushmithaGovindaraj/Advanced-Lane-Detection-System" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </p>
                     </article>
-
-                    <article class="card reveal">
-                        <div class="card__img"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Illustration: a circuit board with two chips and one highlighted high-speed signal trace"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><rect class="d-box" x="18" y="16" width="364" height="193" rx="10"/><text class="d-title" x="36" y="42">SIGNAL INTEGRITY</text><rect class="d-soft" x="60" y="66" width="70" height="70" rx="4"/><rect class="d-soft" x="272" y="76" width="64" height="52" rx="4"/><path class="d-line d-thin" d="M130 80 H180 V58 H272 M130 96 H210 V86 H272 M130 128 H170 V150 H300 V128"/><path class="d-line d-line--key d-thick" d="M130 112 H232 V104 H272"/><circle class="d-via" cx="180" cy="58" r="3.5"/><circle class="d-via" cx="210" cy="86" r="3.5"/><circle class="d-via" cx="232" cy="104" r="3.5"/><path class="d-line d-line--key" d="M60 180 q10 -16 20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/><text class="d-sub d-left" x="196" y="184">predicted with ML</text></svg></div>
-                        <p class="case__kicker">Group project &middot; TU Dortmund &middot; 2023&ndash;2024</p>
+                    <article class="proj reveal">
+                        <div class="proj__fig"><svg class="diagram" viewBox="0 0 400 225" role="img" aria-label="Illustration: a circuit board with two chips and one highlighted high-speed signal trace"><rect class="d-bg" width="400" height="225"/><rect class="d-grid" width="400" height="225"/><rect class="d-box" x="18" y="16" width="364" height="193" rx="10"/><text class="d-title" x="36" y="42">SIGNAL INTEGRITY</text><rect class="d-soft" x="60" y="66" width="70" height="70" rx="4"/><rect class="d-soft" x="272" y="76" width="64" height="52" rx="4"/><path class="d-line d-thin" d="M130 80 H180 V58 H272 M130 96 H210 V86 H272 M130 128 H170 V150 H300 V128"/><path class="d-line d-line--key d-thick" d="M130 112 H232 V104 H272"/><circle class="d-via" cx="180" cy="58" r="3.5"/><circle class="d-via" cx="210" cy="86" r="3.5"/><circle class="d-via" cx="232" cy="104" r="3.5"/><path class="d-line d-line--key" d="M60 180 q10 -16 20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/><text class="d-sub d-left" x="196" y="184">predicted with ML</text></svg></div>
+                        <p class="kicker">Group project &middot; TU Dortmund &middot; 2023&ndash;2024</p>
                         <h3>AI-Based SI/PI-Compliant PCB Design</h3>
-                        <p>Team project: ML models that predict signal integrity of high-speed PCB designs, trained on
-                            a dataset generated with SPICE simulations and Zuken eCADSTAR.</p>
+                        <p>Team project: ML models that predict the signal integrity of high-speed PCB designs, trained on a dataset generated with SPICE simulations and Zuken eCADSTAR.</p>
                         <ul class="tags" aria-label="Tech">
                             <li>Python</li>
                             <li>ML</li>
                             <li>SPICE</li>
                             <li>Signal integrity</li>
                         </ul>
-                        <p class="card__links">
-                            <a class="arrow-link" href="assets/SI_Project_Group.pdf" target="_blank"
-                                rel="noopener">Project report</a>
+                        <p class="proj__links">
+                            <a class="arrow-link" href="assets/SI_Project_Group.pdf" target="_blank" rel="noopener">Project report</a>
                         </p>
                     </article>
                 </div>
@@ -566,7 +500,7 @@
 
 
         <!-- Publications & certifications -->
-        <section class="section section--tint" id="credentials" aria-labelledby="credentials-title">
+        <section class="section" id="credentials" aria-labelledby="credentials-title">
             <div class="wrap">
                 <header class="section__head reveal">
                     <span class="section__num">06</span>
