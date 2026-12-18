@@ -15,8 +15,8 @@ The site covers experience, projects with measured results, publications and cer
 
 ## Tech
 
-Static site: HTML, CSS and vanilla JavaScript, with [GSAP](https://gsap.com/) (CDN) for animations
-and a canvas particle background. Hosted on GitHub Pages; no build step.
+Static site: HTML, CSS and a small vanilla JavaScript file (scroll reveal, active navigation).
+No frameworks or build step; fonts from Google Fonts (Newsreader, IBM Plex). Hosted on GitHub Pages.
 
 ```
 index.html   page content
