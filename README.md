@@ -15,13 +15,15 @@ The site covers experience, projects with measured results, publications and cer
 
 ## Tech
 
-Static site: HTML, CSS and vanilla JavaScript, with [GSAP](https://gsap.com/) (CDN) for animations
-and a canvas particle background. Hosted on GitHub Pages; no build step.
+Static site: HTML, CSS and a small vanilla JavaScript file (EN / DE switch, scroll reveal, active navigation).
+No frameworks or build step; fonts from Google Fonts (Newsreader, IBM Plex). Hosted on GitHub Pages.
+The page opens in English; `?lang=de` opens it in German.
 
 ```
-index.html   page content
+index.html   page content (English)
+i18n-de.js   German text for the language switch
 styles.css   styles
-script.js    animations, typing effect, scroll reveal
+script.js    language switch, scroll reveal, header and navigation state
 assets/      images, CV, reports and certificates
 ```
 
@@ -37,3 +39,7 @@ python -m http.server 8000
 - Email: [sushmitharaj2000@gmail.com](mailto:sushmitharaj2000@gmail.com)
 - LinkedIn: [sushmitha-govindaraj-40534a196](https://linkedin.com/in/sushmitha-govindaraj-40534a196)
 - GitHub: [@SushmithaGovindaraj](https://github.com/SushmithaGovindaraj)
+
+## Earlier design
+
+The previous dark, terminal-style design is kept at [`/dark/`](https://sushmithagovindaraj.github.io/dark/). It shares the `assets/` folder (CV, certificates, photo) with the main site and is marked `noindex`, so search engines only list the main page.
