@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://sushmithagovindaraj.github.io/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Sushmitha Govindaraj - AI &amp; Data Engineer specializing in GenAI, RAG systems, agentic AI, and large-scale data pipelines on Databricks and PySpark. MSc Automation &amp; Robotics, TU Dortmund. Working student in programming and data analysis at Wilo SE. Open to full-time roles in Germany.">
+    <meta name="keywords"
+        content="AI Engineer, Data Scientist, ML Engineer, GenAI Engineer, LLM Engineer, Data Engineer, RAG, LangChain, LangGraph, Databricks, PySpark, Structured Streaming, PyTorch, Deep Learning, Vector Databases, ROS2, SLAM, Sensor Fusion, Germany, Darmstadt, Frankfurt, Rhein-Main, German B1, telc Deutsch B1">
+    <meta name="author" content="Sushmitha Govindaraj">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Sushmitha Govindaraj - AI &amp; Data Engineer">
+    <meta property="og:description"
+        content="AI &amp; Data Engineer building GenAI applications, RAG systems, and data pipelines on Databricks. MSc TU Dortmund, working student at Wilo SE.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+
+    <title>Sushmitha Govindaraj | AI &amp; Data Engineer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Constellation Network Canvas Background -->
+    <canvas id="particles-canvas" aria-hidden="true" role="presentation"></canvas>
+
+    <!-- Navigation Terminal -->
+    <nav class="nav-terminal" role="navigation" aria-label="Main navigation">
+        <div class="nav-terminal__header">
+            <span class="nav-terminal__prompt">root@portfolio:~$</span>
+        </div>
+        <ul class="nav-terminal__menu">
+            <li><a href="#about" class="nav-link" data-scroll>./about</a></li>
+            <li><a href="#skills" class="nav-link" data-scroll>./skills</a></li>
+            <li><a href="#education" class="nav-link" data-scroll>./education</a></li>
+            <li><a href="#experience" class="nav-link" data-scroll>./experience</a></li>
+            <li><a href="#projects" class="nav-link" data-scroll>./projects</a></li>
+            <li><a href="#publications" class="nav-link" data-scroll>./publications</a></li>
+            <li><a href="#certifications" class="nav-link" data-scroll>./certifications</a></li>
+            <li><a href="#contact" class="nav-link" data-scroll>./contact</a></li>
+        </ul>
+        <div class="nav-terminal__status">
+            <span class="status-indicator"></span>
+            <span class="status-text">online</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Terminal Section -->
+        <section id="hero" class="hero-terminal" aria-labelledby="hero-title">
+            <div class="hero-terminal__container">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="terminal-dot terminal-dot--close"></span>
+                        <span class="terminal-dot terminal-dot--minimize"></span>
+                        <span class="terminal-dot terminal-dot--maximize"></span>
+                        <span class="terminal-title">portfolio.sh</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">
+                            <span class="terminal-prompt">$</span>
+                            <span class="terminal-command" id="typing-effect"></span>
+                            <span class="terminal-cursor">█</span>
+                        </div>
+                        <div class="terminal-output" id="terminal-output"></div>
+                    </div>
+                </div>
+                <div class="hero-terminal__content">
+                    <h1 id="hero-title" class="hero-title">
+                        <span class="hero-title__primary"><span class="name-first">Sushmitha</span> <span
+                                class="name-last">Govindaraj</span></span>
+                        <span class="hero-title__secondary">AI & Data Engineer</span>
+                        <span class="hero-title__role">Wilo SE · TU Dortmund University</span>
+                    </h1>
+                    <p class="hero-description">
+                        Building GenAI applications, RAG systems, and production data pipelines, backed by a robotics
+                        and autonomous systems engineering foundation.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="../assets/Sushmitha_Govindaraj_CV_general.pdf" target="_blank"
+                            class="btn btn-primary">View
+                            Resume</a>
+                        <a href="#contact" class="btn btn-secondary" data-scroll>Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Fragment (90/10 Asymmetric) -->
+        <section id="about" class="section-about" aria-labelledby="about-title">
+            <div class="container-asymmetric">
+                <div class="asymmetric-content">
+                    <h2 id="about-title" class="section-title">
+                        <span class="section-title__bracket">[</span>
+                        <span class="section-title__text">About</span>
+                        <span class="section-title__bracket">]</span>
+                    </h2>
+                    <div class="about-grid">
+                        <div class="about-image">
+                            <img src="../assets/headshot.jpg" alt="Sushmitha Govindaraj - AI &amp; Data Engineer"
+                                class="profile-image">
+                        </div>
+                        <div class="about-text">
+                            <p class="about-paragraph">
+                                Hey There!👋 I am Sushmitha Govindaraj, an AI &amp; Data Engineer completing my M.Sc. in
+                                Automation &amp; Robotics at TU Dortmund, Germany. I build GenAI and machine learning
+                                systems end to end: retrieval-augmented generation, agentic workflows with LangChain and
+                                LangGraph, and the data pipelines that feed them.
+                            </p>
+                            <p class="about-paragraph">
+                                At Wilo SE I am a working student in programming and data analysis, working on
+                                industrial IoT pump data: debugging and tuning Databricks Structured Streaming
+                                pipelines, designing automated error-messaging logic for operational data, and running
+                                performance analysis on PySpark workloads. Alongside that I build my own GenAI projects
+                                and measure them: each RAG project ships with tests, a golden question set and
+                                published retrieval scores, including where it falls short.
+                            </p>
+                            <p class="about-paragraph">
+                                My engineering foundation is in robotics and autonomous systems, from sonar-based SLAM
+                                and LSTM underwater odometry to computer vision on the factory floor. That background is
+                                why I care about systems that hold up under real-world data: noisy, out-of-order, and
+                                never quite what the spec promised.
+                            </p>
+                            <p class="about-paragraph about-paragraph--de" lang="de">
+                                <strong>Kurzprofil:</strong> Masterstudentin der Automation &amp; Robotik an der TU
+                                Dortmund und Werkstudentin bei Wilo SE (Programmierung &amp; Datenanalyse mit
+                                Databricks und PySpark). Eigene Projekte zu RAG-Systemen und agentischer KI. Ich suche
+                                eine Vollzeitstelle als AI Engineer oder Data Scientist in Deutschland, bevorzugt im
+                                Rhein-Main-Gebiet (Umzug im Februar 2027) oder remote. Deutsch: B1 (telc), B2 in Vorbereitung.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Graph -->
+        <section id="skills" class="section-skills" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 id="skills-title" class="section-title">
+                    <span class="section-title__wrapper"><span
+                            class="section-title__bracket">[</span>&nbsp;Technical&nbsp;Stack&nbsp;<span
+                            class="section-title__bracket">]</span></span>
+                </h2>
+
+                <div class="skills-container">
+                    <!-- Robotics & Autonomous Systems -->
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Robotics & Autonomous Systems</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">ROS / ROS2</span>
+                            <span class="skill-tag">MoveIt</span>
+                            <span class="skill-tag">Sonar SLAM</span>
+                            <span class="skill-tag">Control Theory</span>
+                            <span class="skill-tag">Sensor Fusion</span>
+                            <span class="skill-tag">Path Planning</span>
+                            <span class="skill-tag">Robotic Manipulation</span>
+                        </div>
+                    </div>
+
+                    <!-- AI & Machine Learning -->
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">AI & Machine Learning / GenAI</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag skill-tag--primary">RAG Systems</span>
+                            <span class="skill-tag">LangChain / LangGraph</span>
+                            <span class="skill-tag">Agentic AI</span>
+                            <span class="skill-tag">Claude / OpenAI APIs</span>
+                            <span class="skill-tag">ChromaDB / FAISS</span>
+                            <span class="skill-tag">Hybrid & Semantic Retrieval</span>
+                            <span class="skill-tag">Prompt Engineering</span>
+                            <span class="skill-tag">PyTorch / TensorFlow</span>
+                            <span class="skill-tag">Deep Learning</span>
+                            <span class="skill-tag">CNN / RNN / LSTM</span>
+                            <span class="skill-tag">Computer Vision</span>
+                            <span class="skill-tag">NLP</span>
+                        </div>
+                    </div>
+
+                    <!-- Development & Big Data -->
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Development & Big Data</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag skill-tag--primary">Python (Expert)</span>
+                            <span class="skill-tag">Databricks</span>
+                            <span class="skill-tag">PySpark / Apache Spark</span>
+                            <span class="skill-tag">Structured Streaming</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">FastAPI</span>
+                            <span class="skill-tag">Streamlit</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">CI/CD</span>
+                            <span class="skill-tag">Azure DevOps</span>
+                            <span class="skill-tag">Git / GitHub</span>
+                            <span class="skill-tag">C++ / C</span>
+                            <span class="skill-tag">Linux / Shell</span>
+                        </div>
+                    </div>
+
+                    <!-- Industrial Engineering -->
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Industrial Engineering</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">PCB Design</span>
+                            <span class="skill-tag">Embedded Systems</span>
+                            <span class="skill-tag">SPICE Simulation</span>
+                            <span class="skill-tag">PLC & SCADA</span>
+                            <span class="skill-tag">MATLAB</span>
+                            <span class="skill-tag">Zuken eCADSTAR</span>
+                            <span class="skill-tag">Signal Processing</span>
+                        </div>
+                    </div>
+
+                    <!-- Cloud & Data Science -->
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Cloud & Data Science</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">AWS (EC2, S3, Lambda)</span>
+                            <span class="skill-tag">Jupyter Notebooks</span>
+                            <span class="skill-tag">NumPy / Pandas</span>
+                            <span class="skill-tag">Scikit-learn</span>
+                            <span class="skill-tag">Matplotlib / Seaborn</span>
+                            <span class="skill-tag">Statistical Analysis</span>
+                            <span class="skill-tag">Predictive Modeling</span>
+                        </div>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="skill-group">
+                        <h3 class="skill-group__title">Languages</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">English (C2)</span>
+                            <span class="skill-tag">German (B1 certified · B2 in progress)</span>
+                            <span class="skill-tag">Tamil (Native)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section-education" aria-labelledby="education-title">
+            <div class="container">
+                <h2 id="education-title" class="section-title">
+                    <span class="section-title__bracket">[</span>
+                    <span class="section-title__text">Education</span>
+                    <span class="section-title__bracket">]</span>
+                </h2>
+
+                <div class="education-grid">
+                    <!-- Masters -->
+                    <div class="education-card" data-reveal>
+                        <div class="education-header">
+                            <img src="../assets/tu-dortmund.jpg" alt="TU Dortmund University" class="education-logo">
+                            <div class="education-info">
+                                <h3 class="education-degree">M.Sc. in Automation & Robotics</h3>
+                                <span class="education-institution">TU Dortmund University, Germany</span>
+                                <span class="education-year">Oct 2022 – Present</span>
+                            </div>
+                        </div>
+                        <div class="education-tags">
+                            <span class="edu-tag">Robotics</span>
+                            <span class="edu-tag">Control Systems</span>
+                            <span class="edu-tag">Machine Learning</span>
+                            <span class="edu-tag">Autonomous Systems</span>
+                            <span class="edu-tag">Sensor Fusion</span>
+                        </div>
+                    </div>
+
+                    <!-- Bachelors -->
+                    <div class="education-card" data-reveal>
+                        <div class="education-header">
+                            <img src="../assets/psglogo.png" alt="PSG College of Technology" class="education-logo">
+                            <div class="education-info">
+                                <h3 class="education-degree">B.E. in Robotics & Automation</h3>
+                                <span class="education-institution">PSG College of Technology, India</span>
+                                <span class="education-year">2018 – 2022</span>
+                            </div>
+                        </div>
+                        <div class="education-tags">
+                            <span class="edu-tag">Robotics</span>
+                            <span class="edu-tag">Embedded Systems</span>
+                            <span class="edu-tag">Industrial Automation</span>
+                            <span class="edu-tag">Robotics Club</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  Experience Timeline -->
+        <section id="experience" class="section-experience" aria-labelledby="experience-title">
+            <div class="container">
+                <h2 id="experience-title" class="section-title">
+                    <span class="section-title__bracket">[</span>
+                    <span class="section-title__text">Experience</span>
+                    <span class="section-title__bracket">]</span>
+                </h2>
+
+                <div class="timeline">
+                    <!-- Wilo Group -->
+                    <div class="timeline-item" data-reveal>
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <img src="../assets/wilo-logo.jpg" alt="Wilo Group" class="company-logo">
+                                <div class="timeline-header-text">
+                                    <h3 class="timeline-title">Working Student, Programming &amp; Data Analysis</h3>
+                                    <span class="timeline-company">Wilo SE, Dortmund</span>
+                                </div>
+                            </div>
+                            <span class="timeline-date">Dec 2025 – Present</span>
+                            <ul class="timeline-details">
+                                <li>Investigated and resolved critical issues in Databricks Structured Streaming
+                                    pipelines: empty micro-batch executions (~60 s runtimes), missing foreachBatch
+                                    writes, and out-of-order timestamp processing</li>
+                                <li>Designed an automated error-messaging concept for pump operational data, defining
+                                    logic rules, output schemas, and actionable message descriptions from On-Time
+                                    Analysis results</li>
+                                <li>Built Python data processing scripts that automated filtering and output file
+                                    generation for operational pump datasets, cutting manual effort significantly</li>
+                                <li>Ran runtime performance analysis on PySpark pipelines to locate long-running
+                                    bottlenecks and evaluate optimization approaches</li>
+                                <li>Authored test specifications (Off-Time Calculation, LPWAN Analysis) and validated
+                                    system behaviour against edge cases inside an automated testing pipeline</li>
+                                <li>Prototyped an AI-driven PowerPoint style-conversion agent, applying GenAI to an
+                                    internal workflow bottleneck</li>
+                                <li>Presented streaming investigations and concept recommendations to the team; tracked
+                                    all work in Azure DevOps</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Master Thesis -->
+                    <div class="timeline-item" data-reveal>
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <img src="../assets/tu-dortmund.jpg" alt="TU Dortmund University" class="company-logo">
+                                <div class="timeline-header-text">
+                                    <h3 class="timeline-title">Master Thesis Student</h3>
+                                    <span class="timeline-company">TU Dortmund University</span>
+                                </div>
+                            </div>
+                            <span class="timeline-date">Nov 2024 – June 2025</span>
+                            <ul class="timeline-details">
+                                <li>Research on sonar-based SLAM for GNSS-free localization of
+                                    autonomous vessels</li>
+                                <li>Built localization system using IMU, DVL, and sonar in ROS2</li>
+                                <li>Designed LSTM neural network to improve underwater odometry</li>
+                            </ul>
+                            <div class="timeline-links">
+                                <a href="../assets/Thesis.pdf" class="btn btn--small btn--outline" target="_blank">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                        <polyline points="14 2 14 8 20 8"></polyline>
+                                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                                        <polyline points="10 9 9 9 8 9"></polyline>
+                                    </svg>
+                                    View Thesis
+                                </a>
+                                <a href="https://github.com/SushmithaGovindaraj/Extended-Sonar-based-SLAM-for-GNSS-free-Localization-of-Autonomous-Vessels"
+                                    class="btn btn--small btn--outline" target="_blank">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                        </path>
+                                    </svg>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Research Assistant -->
+                    <div class="timeline-item" data-reveal>
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <img src="../assets/tu-dortmund.jpg" alt="TU Dortmund University" class="company-logo">
+                                <div class="timeline-header-text">
+                                    <h3 class="timeline-title">Research Assistant</h3>
+                                    <span class="timeline-company">TU Dortmund University, Information Processing
+                                        Laboratory</span>
+                                </div>
+                            </div>
+                            <span class="timeline-date">June 2024 – May 2025</span>
+                            <ul class="timeline-details">
+                                <li>Built Python ML pipelines for preprocessing, training, and automated evaluation</li>
+                                <li>Applied machine learning to signal-pattern analysis for improved circuit
+                                    performance and signal integrity</li>
+                                <li>Optimized signal processing in embedded systems using AI-driven modeling</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- AAtek Robo -->
+                    <div class="timeline-item" data-reveal>
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <img src="../assets/aatek-robo.jpg" alt="AAtek Robo Private Limited" class="company-logo">
+                                <div class="timeline-header-text">
+                                    <h3 class="timeline-title">Project Intern</h3>
+                                    <span class="timeline-company">AAtek Robo Private Limited</span>
+                                </div>
+                            </div>
+                            <span class="timeline-date">Dec 2021 – May 2022</span>
+                            <ul class="timeline-details">
+                                <li>Developed robotic automation for RTPCR sample collection</li>
+                                <li>Used Python + ROS for robot control</li>
+                                <li>Implemented computer vision for detection</li>
+                                <li>Improved lab automation via intelligent control systems</li>
+                            </ul>
+                            <div class="timeline-links">
+                                <a href="../assets/AAtek_Internship_Report.pdf" class="btn btn--small btn--outline" target="_blank">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                        <polyline points="14 2 14 8 20 8"></polyline>
+                                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                                        <polyline points="10 9 9 9 8 9"></polyline>
+                                    </svg>
+                                    View Report
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid (Fragmented) -->
+        <section id="projects" class="section-projects" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 id="projects-title" class="section-title">
+                    <span class="section-title__bracket">[</span>
+                    <span class="section-title__text">Featured Projects</span>
+                    <span class="section-title__bracket">]</span>
+                </h2>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Sonar SLAM (Big Box / Featured) -->
+                    <article class="project-card project-card--featured" data-reveal>
+                        <div class="project-card__image">
+                            <img src="assets/project-sonar-slam.png" alt="Sonar-Based SLAM for Autonomous Vessels"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card__header">
+                            <h3 class="project-card__title">Sonar-Based SLAM for Autonomous Vessels</h3>
+                            <span class="project-card__tag">Master Thesis</span>
+                        </div>
+                        <p class="project-card__description">
+                            GNSS-free localization research using sensor fusion (IMU + DVL + Sonar).
+                            Implemented LSTM neural network for underwater odometry in ROS2.
+                        </p>
+                        <div class="project-card__tech">
+                            <span class="tech-tag">ROS2</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">LSTM</span>
+                            <span class="tech-tag">Sensor Fusion</span>
+                        </div>
+                        <div class="project-card__links">
+                            <a href="../assets/Thesis.pdf" class="btn btn--small btn--outline" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                                Thesis
+                            </a>
+                            <a href="https://github.com/SushmithaGovindaraj/Extended-Sonar-based-SLAM-for-GNSS-free-Localization-of-Autonomous-Vessels"
+                                class="btn btn--small btn--outline" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Hybrid-RAG Multi-Paper Research System -->
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__image">
+                            <img src="assets/project-hybrid-rag-app.png" alt="Screenshot of the Hybrid-RAG research app"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card__header">
+                            <h3 class="project-card__title">Hybrid-RAG Research System</h3>
+                            <span class="project-card__tag">Advanced RAG</span>
+                        </div>
+                        <p class="project-card__description">
+                            Ask questions across several research papers and get answers with section-level citations.
+                            Retrieval combines vector search with BM25 keyword matching (reciprocal rank fusion);
+                            answers stream from the Claude API.
+                        </p>
+                        <p class="project-card__result">
+                            <strong>Measured:</strong> hit@1 0.90 hybrid vs 0.80 vector-only on a 20-question golden
+                            set (MRR 0.93 vs 0.90). Tested with pytest and GitHub Actions CI.
+                        </p>
+                        <div class="project-card__tech">
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">ChromaDB</span>
+                            <span class="tech-tag">BM25</span>
+                            <span class="tech-tag">Claude API</span>
+                            <span class="tech-tag">SSE Streaming</span>
+                        </div>
+                        <div class="project-card__links">
+                            <a href="https://github.com/SushmithaGovindaraj/Hybrid-RAG-Multi-Paper-Research-System"
+                                class="btn btn--small btn--outline github-link" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Industrial RAG Assistant -->
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__image">
+                            <img src="assets/project-industrial-rag-app.png" alt="Screenshot of the Industrial RAG Assistant app" loading="lazy">
+                        </div>
+                        <div class="project-card__header">
+                            <h3 class="project-card__title">Industrial RAG Assistant</h3>
+                            <span class="project-card__tag">GenAI</span>
+                        </div>
+                        <p class="project-card__description">
+                            Question answering over technical manuals with source citations, using TF-IDF vectors in
+                            FAISS and the Claude API. Runs in Docker and has a retrieval-only demo mode that needs no
+                            API key.
+                        </p>
+                        <p class="project-card__result">
+                            <strong>Measured:</strong> hit@3 1.00 on direct questions, 0.60 on reworded ones (18
+                            questions). The gap shows where keyword-based retrieval stops working.
+                        </p>
+                        <div class="project-card__tech">
+                            <span class="tech-tag">Claude API</span>
+                            <span class="tech-tag">FAISS</span>
+                            <span class="tech-tag">TF-IDF</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                        <div class="project-card__links">
+                            <a href="https://github.com/SushmithaGovindaraj/industrial-rag-assistant"
+                                class="btn btn--small btn--outline" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Autonomous AI Research Agent -->
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__image">
+                            <img src="assets/project-autonomous-agent.png" alt="Autonomous AI Research Agent"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card__header">
+                            <h3 class="project-card__title">Autonomous AI Research Agent</h3>
+                            <span class="project-card__tag">Agentic AI</span>
+                        </div>
+                        <p class="project-card__description">
+                            A LangGraph agent that breaks a research question into steps, gathers and analyses
+                            information with tools, and produces a report with charts, using the Claude API.
+                        </p>
+                        <div class="project-card__tech">
+                            <span class="tech-tag">LangGraph</span>
+                            <span class="tech-tag">Claude</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Streamlit</span>
+                        </div>
+                        <div class="project-card__links">
+                            <a href="https://github.com/SushmithaGovindaraj/Autonomous-AI-Research-Agent"
+                                class="btn btn--small btn--outline" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Lane Detection -->
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__image">
+                            <img src="assets/project-lane-detection.png" alt="Advanced Lane Detection System"
+                                loading="lazy">
+                        </div>
+                        <div class="project-card__header">
+                            <h3 class="project-card__title">Advanced Lane Detection System</h3>
+                            <span class="project-card__tag">Computer Vision</span>
+                        </div>
+                        <p class="project-card__description">
+                            Real-time CV for autonomous navigation using Canny edge detection, Hough Transform,
+                            ROI masking, and temporal smoothing.
+                        </p>
+                        <div class="project-card__tech">
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Computer Vision</span>
+                        </div>
+                        <div class="project-card__links">
+                            <a href="https://github.com/SushmithaGovindaraj/Advanced-Lane-Detection-System"
+                                class="btn btn--small btn--outline" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: AI-based PCB design (university group project) -->
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__image">
+                            <img src="assets/project-pcb.png" alt="AI-Based SI/PI-Compliant PCB Design" loading="lazy">
+                        </div>
+                        <div class="project-card__header">
+                            <h3 class="project-card__title">AI-Based SI/PI-Compliant PCB Design</h3>
+                            <span class="project-card__tag">Group Project</span>
+                        </div>
+                        <p class="project-card__description">
+                            Team project at TU Dortmund: ML models that predict signal integrity of high-speed PCB
+                            designs, trained on a dataset generated with SPICE simulations and Zuken eCADSTAR.
+                        </p>
+                        <div class="project-card__tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="tech-tag">SPICE</span>
+                            <span class="tech-tag">Signal Integrity</span>
+                        </div>
+                        <div class="project-card__links">
+                            <a href="../assets/SI_Project_Group.pdf" class="btn btn--small btn--outline" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                                View Report
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Publications -->
+        <section id="publications" class="section-publications">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-title__bracket">[</span>
+                    <span class="section-title__text">Publications</span>
+                    <span class="section-title__bracket">]</span>
+                </h2>
+
+                <div class="publications-list">
+                    <div class="publication-item" data-reveal>
+                        <span class="credential-icon">📖</span>
+                        <div class="credential-content">
+                            <h4 class="credential-title">RFID-based Human Following Load Carrier</h4>
+                            <p class="credential-description">Research on human-robot interaction using RFID for
+                                autonomous industrial transport and tracking</p>
+                            <a href="../assets/RFID+based+Human+Following+Load+Carrier+changed.pdf" target="_blank"
+                                class="publication-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                </svg>
+                                View Publication
+                            </a>
+                        </div>
+                    </div>
+                    <div class="publication-item" data-reveal>
+                        <span class="credential-icon">📖</span>
+                        <div class="credential-content">
+                            <h4 class="credential-title">Robotic Arm on Omnidirectional Base</h4>
+                            <p class="credential-description">Design and integration study of a 5-axis manipulator on a
+                                Mecanum base</p>
+                            <a href="../assets/3.+BB-+Robotic+Arm++Final.pdf" target="_blank" class="publication-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                </svg>
+                                View Publication
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications" class="section-certifications">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-title__bracket">[</span>
+                    <span class="section-title__text">Certifications</span>
+                    <span class="section-title__bracket">]</span>
+                </h2>
+
+                <div class="cert-grid">
+                    <!-- telc Deutsch B1 -->
+                    <div class="cert-card" data-reveal>
+                        <div class="cert-icon">🇩🇪</div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">telc Deutsch B1</h4>
+                            <div class="cert-issuer">
+                                <span>telc gGmbH</span>
+                                <span class="cert-date">Aug 2026</span>
+                            </div>
+                            <a href="https://results.telc.net/vb?credential=telc-NE6MAqE" target="_blank"
+                                rel="noopener noreferrer" class="cert-link"><svg xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>Verify Certificate</a>
+                        </div>
+                    </div>
+
+                    <!-- 1. Claude Code in Action -->
+                    <div class="cert-card" data-reveal>
+                        <div class="cert-icon">🤖</div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">Claude Code in Action</h4>
+                            <div class="cert-issuer">
+                                <span>Anthropic</span>
+                                <span class="cert-date">Mar 2026</span>
+                            </div>
+                            <a href="../assets/Certificates/Claude Code in Action.pdf" target="_blank"
+                                class="cert-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>View Certificate</a>
+                        </div>
+                    </div>
+
+                    <!-- 2. Databricks - AI Agent Fundamentals -->
+                    <div class="cert-card" data-reveal>
+                        <div class="cert-icon">🔷</div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">AI Agent Fundamentals</h4>
+                            <div class="cert-issuer">
+                                <span>Databricks</span>
+                                <span class="cert-date">Mar 2026</span>
+                            </div>
+                            <a href="../assets/Certificates/DB AI.pdf" target="_blank" class="cert-link"><svg
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>View Certificate</a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Databricks - Databricks Fundamentals -->
+                    <div class="cert-card" data-reveal>
+                        <div class="cert-icon">🔷</div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">Databricks Fundamentals</h4>
+                            <div class="cert-issuer">
+                                <span>Databricks</span>
+                                <span class="cert-date">Mar 2026</span>
+                            </div>
+                            <a href="../assets/Certificates/DB.pdf" target="_blank" class="cert-link"><svg
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>View Certificate</a>
+                        </div>
+                    </div>
+
+                    <!-- Hugging Face -->
+                    <div class="cert-card" data-reveal>
+                        <div class="cert-icon">🤗</div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">Fundamentals of Agents</h4>
+                            <div class="cert-issuer">
+                                <span>Hugging Face</span>
+                                <span class="cert-date">Oct 2025</span>
+                            </div>
+                            <a href="../assets/Certificates/Hugging Face.png" target="_blank" class="cert-link"><svg
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>View
+                                Certificate</a>
+                        </div>
+                    </div>
+
+                    <!-- 2. AWS - Art of the Possible -->
+                    <div class="cert-card" data-reveal>
+                        <div class="cert-icon">☁️</div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">Introduction to Generative AI - Art of the Possible</h4>
+                            <div class="cert-issuer">
+                                <span>AWS</span>
+                                <span class="cert-date">Oct 2025</span>
+                            </div>
+                            <a href="../assets/Certificates/AWS - Art of the Possible.pdf" target="_blank"
+                                class="cert-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>View Certificate</a>
+                        </div>
+                    </div>
+
+                    <!-- 3. AWS - No-code ML -->
+                    <div class="cert-card" data-reveal>
+                        <div class="cert-icon">☁️</div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">No-code Machine Learning and Generative AI on AWS</h4>
+                            <div class="cert-issuer">
+                                <span>AWS</span>
+                                <span class="cert-date">Oct 2025</span>
+                            </div>
+                            <a href="../assets/Certificates/AWS - No-code ML.pdf" target="_blank" class="cert-link"><svg
+                                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>View
+                                Certificate</a>
+                        </div>
+                    </div>
+
+                    <!-- 4. AWS - Building GenAI Org -->
+                    <div class="cert-card" data-reveal>
+                        <div class="cert-icon">☁️</div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">Building a Generative AI-Ready Organization</h4>
+                            <div class="cert-issuer">
+                                <span>AWS</span>
+                                <span class="cert-date">Oct 2025</span>
+                            </div>
+                            <a href="../assets/Certificates/AWS - Building GenAI Org.pdf" target="_blank"
+                                class="cert-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="8" r="7"></circle>
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                                </svg>View Certificate</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Terminal -->
+        <section id="contact" class="section-contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="section-title">
+                    <span class="section-title__bracket">[</span>
+                    <span class="section-title__text">Get in Touch</span>
+                    <span class="section-title__bracket">]</span>
+                </h2>
+
+                <div class="contact-grid">
+                    <div class="contact-terminal" data-reveal>
+                        <div class="terminal-window">
+                            <div class="terminal-header">
+                                <span class="terminal-dot terminal-dot--close"></span>
+                                <span class="terminal-dot terminal-dot--minimize"></span>
+                                <span class="terminal-dot terminal-dot--maximize"></span>
+                                <span class="terminal-title">contact.sh</span>
+                            </div>
+                            <div class="terminal-body">
+                                <div class="terminal-line">
+                                    <span class="terminal-prompt">$</span>
+                                    <span class="terminal-text">cat contact.info</span>
+                                </div>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <span class="contact-label">location:</span>
+                                        <span class="contact-link">Dortmund, Germany (moving to Rhein-Main, Feb 2027)</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <span class="contact-label">email:</span>
+                                        <a href="mailto:sushmitharaj2000@gmail.com"
+                                            class="contact-link">sushmitharaj2000@gmail.com</a>
+                                    </div>
+                                    <div class="contact-item">
+                                        <span class="contact-label">linkedin:</span>
+                                        <a href="https://linkedin.com/in/sushmitha-govindaraj-40534a196" target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="contact-link">sushmitha-govindaraj-40534a196</a>
+                                    </div>
+                                    <div class="contact-item">
+                                        <span class="contact-label">github:</span>
+                                        <a href="https://github.com/SushmithaGovindaraj" target="_blank"
+                                            rel="noopener noreferrer" class="contact-link">SushmithaGovindaraj</a>
+                                    </div>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-prompt">$</span>
+                                    <span class="terminal-cursor">█</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-cta" data-reveal>
+                        <h3 class="contact-cta__title">Open to Full-Time Roles</h3>
+                        <p class="contact-cta__text">
+                            I am looking for a full-time position as an AI Engineer or Data Scientist in Germany,
+                            preferably in the Rhein-Main region (Darmstadt, Frankfurt), where I am moving in
+                            February 2027, or remote. I am happy to talk
+                            about RAG systems, data pipelines on Databricks, or any of the projects above.
+                        </p>
+                        <div class="contact-buttons">
+                            <a href="mailto:sushmitharaj2000@gmail.com" class="btn btn-primary">Send Email</a>
+                            <a href="https://linkedin.com/in/sushmitha-govindaraj-40534a196" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    <span class="terminal-prompt">$</span>
+                    © 2026 Sushmitha Govindaraj. All rights reserved.
+                </p>
+                <p class="footer-built">
+                    Built with <span class="highlight">passion</span> for AI & data engineering
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

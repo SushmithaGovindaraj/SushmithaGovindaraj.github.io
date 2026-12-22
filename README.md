@@ -39,3 +39,7 @@ python -m http.server 8000
 - Email: [sushmitharaj2000@gmail.com](mailto:sushmitharaj2000@gmail.com)
 - LinkedIn: [sushmitha-govindaraj-40534a196](https://linkedin.com/in/sushmitha-govindaraj-40534a196)
 - GitHub: [@SushmithaGovindaraj](https://github.com/SushmithaGovindaraj)
+
+## Earlier design
+
+The previous dark, terminal-style design is kept at [`/dark/`](https://sushmithagovindaraj.github.io/dark/). It shares the `assets/` folder (CV, certificates, photo) with the main site and is marked `noindex`, so search engines only list the main page.
